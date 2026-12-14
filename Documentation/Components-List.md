@@ -4,19 +4,19 @@
 ### Main Controller
 - 1 × ESP32 DevKit V1
 
-## Sensors
+### Sensors
 - 1 × Soil Moisture Sensor
 - 1 × DHT11 Temperature and Humidity Sensor
 
-## Display
+### Display
 - 1 × OLED Display (I2C)
 
-## Pump Control
+### Pump Control
 - 1 × Single-Channel Relay Module
 - 1 × DC Water Pump
 - 1 × Suitable DC Power Supply
 
-## Indicators
+### Indicators
 - 1 × Red LED
 - 1 × Green LED
 - 1 × Yellow LED
@@ -24,7 +24,7 @@
 - 4 × 220Ω Resistor
 - 1 × 5V Mini Buzzer
 
-## Other Materials
+### Other Materials
 - BreadBoard
 - Jumper Wires
 - Connecting Wires

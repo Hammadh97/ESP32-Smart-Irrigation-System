@@ -1,5 +1,5 @@
 # MRH Innovation
-# ESP32 IoT Smart Irrigation System
+## ESP32 IoT Smart Irrigation System
 
 ### Main Controller
 - 1 × ESP32 DevKit V1
